@@ -1,0 +1,11 @@
+**
+!frontend/
+!frontend/src/**
+!frontend/index.html
+!frontend/package*.json
+!frontend/tsconfig.json
+!frontend/vite.config.ts
+!backend/
+!backend/app/**
+!backend/requirements.lock
+**/__pycache__

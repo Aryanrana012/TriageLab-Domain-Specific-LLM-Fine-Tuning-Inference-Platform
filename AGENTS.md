@@ -1,0 +1,2 @@
+# TriageLab
+Keep private archives, prompts, model weights, ticket content and telemetry out of Git. Never train here. Require frozen instructions and verified local weights before inference. Preserve invalid outputs as failures. Keep historical and runtime measurements separate. Run backend tests, frontend tests and production build after changes. Update docs/IMPLEMENTATION_STATUS.md with verification evidence.
